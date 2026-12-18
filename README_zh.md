@@ -1,5 +1,7 @@
 # Novel2Drama-NVIDIA-Infra v2.0 — 小说转短剧流水线（NVIDIA 基础设施版）
 
+[![CI](https://github.com/canglongfei/Novel2Drama-NVIDIA-Infra/actions/workflows/ci.yml/badge.svg?branch=v2.0)](https://github.com/canglongfei/Novel2Drama-NVIDIA-Infra/actions/workflows/ci.yml)
+
 > 仓库：`Novel2Drama-NVIDIA-Infra` ｜ https://github.com/canglongfei/Novel2Drama-NVIDIA-Infra
 > A 卡优化版：https://github.com/canglongfei/Novel2Drama-AMD
 
@@ -97,7 +99,7 @@ GUI ② 区的「切割文章…（先切长文）」提供同样的功能，份
 C:\ComfyUI\ai\python_embeded\python.exe text_to_json.py --input novel.txt --out shots.json
 ```
 
-分镜提示模板见 `llm_prompt_zh.txt`（**基础模板，可自行修改**）。`shots.json` 的三种常见形状由 `shots_io.py` 自动识别：平铺（推荐）、分块分镜稿（`blocks`）、按场次分组（`scenes`）。字段不完整时会直接提示缺什么，而不是抛 `KeyError`。
+分镜提示模板见 `llm_prompt_zh.example.txt`（**示例模板**；复制为 `llm_prompt_zh.txt` 后自行修改，代码优先读 `llm_prompt_zh.txt`）。`shots.json` 的三种常见形状由 `shots_io.py` 自动识别：平铺（推荐）、分块分镜稿（`blocks`）、按场次分组（`scenes`）。字段不完整时会直接提示缺什么，而不是抛 `KeyError`。
 
 ### 6. 批量生成
 
@@ -250,7 +252,7 @@ pipeline/
   tts_xfyun.py            讯飞 TTS
   preview_tts.py          配音试听
   config.json             配置（占位符模板）
-  llm_prompt_zh.txt       分镜提示模板
+  llm_prompt_zh.example.txt 分镜示例模板（可复制为 llm_prompt_zh.txt）
   shots.example.json      示例分镜
 ```
 
