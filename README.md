@@ -45,7 +45,7 @@
 | `doctor.py` | 一键环境自检（Python/配置/端口/ffmpeg/磁盘/档位，离线） |
 | `plugin_loader.py` / `plugins/` | 插件基座与示例（manifest 校验 + hook，默认不加载） |
 | `tests/` | 离线自检（63 项，无需 GPU） |
-| `docs/` | FAQ、配置参考、兼容矩阵、发布说明、英文 README |
+| `docs/` | FAQ、配置参考、兼容矩阵、发布说明、英文 README、许可说明 |
 | `THIRD_PARTY_LICENSES.md` | 第三方组件与许可 |
 <img width="1873" height="1809" alt="524c98db-5953-4997-a03f-98d598b6df90" src="https://github.com/user-attachments/assets/dacd6af1-cc4a-4365-8c90-2541545cd246" />
 
